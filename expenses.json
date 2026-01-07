@@ -1,0 +1,23 @@
+[
+  {
+    "id": 3,
+    "date": "2026-01-07",
+    "description": "Lunch",
+    "amount": "240",
+    "category": "Food"
+  },
+  {
+    "id": 4,
+    "date": "2026-01-07",
+    "description": "Cinema",
+    "amount": "300",
+    "category": "Rest"
+  },
+  {
+    "id": 5,
+    "date": "2026-01-07",
+    "description": "Dinner",
+    "amount": "30",
+    "category": "Food"
+  }
+]
