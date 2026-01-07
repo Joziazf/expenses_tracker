@@ -71,7 +71,7 @@ if command == 'add':
             raise ValueError
 
     except:
-        print('Введена неккоректная сумма. Она должна быть положительной')
+        print('Введена некорректная сумма. Она должна быть положительной')
         sys.exit()
 
     expenses = check_file_json()
@@ -92,7 +92,7 @@ if command == 'add':
 elif command == 'list':
     expenses = check_file_json()
     if len(sys.argv) == 2:
-        if not(expenses):
+        if not expenses:
             print('Расходов ещё нет')
         else:
             for expense in expenses:
