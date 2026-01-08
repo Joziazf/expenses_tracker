@@ -1,22 +1,22 @@
-# Expense Tracker CLI
+## Expense Tracker CLI
+A simple Python CLI tool for tracking expenses. It allows you to add, delete, and view expenses, generate reports, and export data to CSV.
 
-Простой CLI-трекер расходов на Python. Позволяет добавлять, удалять, просматривать расходы, получать отчёты и экспортировать данные в CSV.  
+## Features
+Add a new expense with an amount, description, and category.
 
----
+View all expenses.
 
-## Возможности
+Filter expenses by description.
 
-- Добавление нового расхода с указанием суммы, описания и категории.
-- Просмотр всех расходов.
-- Просмотр расходов по описанию (фильтр).
-- Удаление расхода по ID.
-- Получение суммарной суммы расходов.
-- Получение суммы расходов за конкретный месяц.
-- Экспорт расходов в CSV файл.
-- Подсказка по доступным командам (`--help`).
+Delete an expense by ID.
 
----
+View total expenses.
 
-## Установка
+View expenses for a specific month.
 
-1. Клонируйте репозиторий или скопируйте файлы проекта в папку
+Export expenses to a CSV file.
+
+View available commands (--help).
+
+## Installation
+Clone the repository or copy the project files into a directory.
